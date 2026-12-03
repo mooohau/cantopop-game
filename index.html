@@ -266,7 +266,7 @@
         </div>
 
         <!-- 自訂區網 Server 位址設定 -->
-        <div class="max-w-xl mx-auto mb-6 rounded-2xl bg-slate-950/75 border border-slate-800 p-3.5 text-left">
+        <div id="firebaseConfigPanel" class="hidden max-w-xl mx-auto mb-6 rounded-2xl bg-slate-950/75 border border-slate-800 p-3.5 text-left">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
             <span class="text-xs font-bold text-amber-300">🔥 Firebase 雲端即時連線設定（PC + 手機跨網對戰）</span>
             <div class="flex items-center gap-3">
@@ -1192,6 +1192,17 @@
     };
 
     const appId = typeof __app_id !== "undefined" ? __app_id : "cantopop-party-live";
+    const BUILTIN_FIREBASE_CONFIG = {
+      apiKey: "AIzaSyACdTp8KoV3JDeVk7ju9KcsCBEBiTHOpCg",
+      authDomain: "guessthecantopop.firebaseapp.com",
+      databaseURL: "https://guessthecantopop-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "guessthecantopop",
+      storageBucket: "guessthecantopop.firebasestorage.app",
+      messagingSenderId: "424246997514",
+      appId: "1:424246997514:web:dc6cccfcaefd8f1218e5f3",
+      measurementId: "G-RDCKTRFG0D"
+    };
+
     let firebaseApp = null;
     let firebaseAuth = null;
     let firebaseRtdb = null;
@@ -1200,51 +1211,53 @@
     const localRoomStore = new Map();
     const roomListeners = new Map();
     const roomPlaylistCache = new Map();
-
     const localBus = NETWORK_CONFIG.intranet.enabled
       ? new BroadcastChannel(NETWORK_CONFIG.intranet.broadcastChannelName)
       : null;
 
-    function sleep(ms) {
-      return new Promise(resolve => setTimeout(resolve, ms));
+    function normalizeFirebaseConfig(raw) {
+      if (!raw || typeof raw !== "object") return null;
+      const apiKey = (raw.apiKey || "").trim();
+      const projectId = (raw.projectId || "").trim();
+      if (!apiKey || !projectId) return null;
+      const databaseURL = (raw.databaseURL || "").trim() ||
+        `https://${projectId}-default-rtdb.firebaseio.com`;
+      return {
+        apiKey,
+        authDomain: (raw.authDomain || `${projectId}.firebaseapp.com`).trim(),
+        databaseURL,
+        projectId,
+        storageBucket: (raw.storageBucket || `${projectId}.firebasestorage.app`).trim(),
+        messagingSenderId: (raw.messagingSenderId || "").trim(),
+        appId: (raw.appId || "").trim()
+      };
     }
 
-    function normalizeFirebaseConfig(cfg) {
-      if (!cfg || typeof cfg !== "object") return null;
-      if (!cfg.apiKey || !cfg.projectId) return null;
-      const out = { ...cfg };
-      if (!out.databaseURL && out.projectId) {
-        out.databaseURL = `https://${out.projectId}-default-rtdb.firebaseio.com`;
-      }
-      return out;
-    }
-
-    function parseFirebaseConfigInput(rawText) {
-      if (!rawText || typeof rawText !== "string") return null;
-      let cleaned = rawText.trim();
-      const braceStart = cleaned.indexOf("{");
-      const braceEnd = cleaned.lastIndexOf("}");
-      if (braceStart !== -1 && braceEnd > braceStart) {
-        cleaned = cleaned.slice(braceStart, braceEnd + 1);
-      }
+    function parseFirebaseConfigInput(str) {
+      if (!str) return null;
       try {
-        const parsed = JSON.parse(cleaned);
-        const norm = normalizeFirebaseConfig(parsed);
-        if (norm) return norm;
+        const direct = JSON.parse(str);
+        return normalizeFirebaseConfig(direct);
       } catch (_) {}
       try {
-        const relaxed = cleaned
-          .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
-          .replace(/'/g, '"')
-          .replace(/,\s*}/g, "}");
-        const parsed = JSON.parse(relaxed);
-        const norm = normalizeFirebaseConfig(parsed);
-        if (norm) return norm;
-      } catch (_) {}
-      return null;
+        const objMatch = str.match(/\{[\s\S]*\}/);
+        if (!objMatch) return null;
+        const jsonLike = objMatch[0]
+          .replace(/\/\/.*$/gm, "")
+          .replace(/\/\*[\s\S]*?\*\//g, "")
+          .replace(/([{,]\s*)([a-zA-Z0-9_$]+)\s*:/g, '$1"$2":')
+          .replace(/'([^']*)'/g, '"$1"')
+          .replace(/,\s*([}\]])/g, "$1");
+        return normalizeFirebaseConfig(JSON.parse(jsonLike));
+      } catch (_) {
+        return null;
+      }
     }
 
     function resolveFirebaseConfig() {
+      if (BUILTIN_FIREBASE_CONFIG && BUILTIN_FIREBASE_CONFIG.apiKey && BUILTIN_FIREBASE_CONFIG.databaseURL) {
+        return normalizeFirebaseConfig(BUILTIN_FIREBASE_CONFIG);
+      }
       if (typeof __firebase_config !== "undefined" && __firebase_config) {
         try {
           const envCfg = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
