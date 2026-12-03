@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>霓虹金曲夜｜聽歌仔估歌名</title>
+  <title>霓虹金曲夜｜聽歌仔估歌名 </title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -651,9 +651,9 @@
     // 1. 精選 80 首經典及流行廣東歌資料庫（附旋律音符後備）
     // =========================================================================
     const CANTOPOP_SONGS = [
-      { id: "hoi_fut_tin_hung", title: "海闊天空", searchQuery: "海闊天空 Beyond", matchKeywords: ["海闊天空", "海阔天空"], artist: "Beyond", artistAliases: ["beyond"], era: "90年代經典", aliases: ["海阔天空"], notes: [392, 440, 523.25, 493.88, 392, 329.63, 392, 440, 392] },
-      { id: "hei_fun_nei", title: "喜歡你", searchQuery: "喜歡你 Beyond", matchKeywords: ["喜歡你", "喜欢你"], artist: "Beyond", artistAliases: ["beyond"], era: "80年代經典", aliases: ["喜欢你"], notes: [329.63, 392, 440, 493.88, 523.25, 493.88, 440, 392] },
-      { id: "gwang_fai_seui_yuet", title: "光輝歲月", searchQuery: "光輝歲月 Beyond", matchKeywords: ["光輝歲月", "光辉岁月"], artist: "Beyond", artistAliases: ["beyond"], era: "90年代經典", aliases: ["光辉岁月"], notes: [329.63, 329.63, 392, 440, 392, 329.63, 293.66, 329.63] },
+      { id: "hoi_fut_tin_hung", title: "真的愛你", searchQuery: "真的愛你 Beyond", matchKeywords: ["真的愛你", "真的爱你"], artist: "Beyond", artistAliases: ["beyond"], era: "80年代經典", aliases: ["真的爱你"], notes: [392, 440, 523.25, 493.88, 392, 329.63, 392, 440, 392] },
+      { id: "hei_fun_nei", title: "冷雨夜", searchQuery: "冷雨夜 Beyond", matchKeywords: ["冷雨夜"], artist: "Beyond", artistAliases: ["beyond"], era: "80年代經典", aliases: [], notes: [329.63, 392, 440, 493.88, 523.25, 493.88, 440, 392] },
+      { id: "gwang_fai_seui_yuet", title: "情人", searchQuery: "情人 Beyond", matchKeywords: ["情人"], artist: "Beyond", artistAliases: ["beyond"], era: "90年代經典", aliases: [], notes: [329.63, 329.63, 392, 440, 392, 329.63, 293.66, 329.63] },
       { id: "jui", title: "追", searchQuery: "追 張國榮", matchKeywords: ["追"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "90年代經典", aliases: [], notes: [261.63, 329.63, 392, 440, 392, 329.63, 293.66, 261.63] },
       { id: "gam_sang_gam_sai", title: "左右手", searchQuery: "左右手 張國榮", matchKeywords: ["左右手"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "90年代經典", aliases: [], notes: [349.23, 440, 523.25, 493.88, 440, 392, 349.23] },
       { id: "sai_gaai_chat_yat", title: "七友", searchQuery: "七友 梁漢文", matchKeywords: ["七友"], artist: "梁漢文", artistAliases: ["edmond leung", "梁漢文", "梁汉文"], era: "00年代K歌", aliases: [], notes: [392, 440, 523.25, 493.88, 440, 392, 329.63] },
@@ -666,7 +666,7 @@
       { id: "yik_yau_mei_jeun", title: "約定", searchQuery: "約定 王菲", matchKeywords: ["約定", "约定"], artist: "王菲", artistAliases: ["faye wong", "王菲"], era: "90年代經典", aliases: ["约定"], notes: [392, 329.63, 293.66, 261.63, 293.66, 329.63, 392] },
       { id: "chong_oi", title: "命硬", searchQuery: "命硬 側田", matchKeywords: ["命硬"], artist: "側田", artistAliases: ["justin lo", "側田", "侧田"], era: "00年代K歌", aliases: [], notes: [329.63, 392, 440, 523.25, 493.88, 440, 392] },
       { id: "nui_yan_bou_siu_sam", title: "默契", searchQuery: "默契 鄭秀文", matchKeywords: ["默契"], artist: "鄭秀文", artistAliases: ["sammi cheng", "鄭秀文", "郑秀文"], era: "90年代經典", aliases: [], notes: [349.23, 392, 440, 392, 349.23, 329.63, 293.66] },
-      { id: "chong_lau_bat_sik", title: "一起走過的日子", searchQuery: "一起走過的日子 劉德華", matchKeywords: ["一起走過的日子", "一起走过的日子"], artist: "劉德華", artistAliases: ["andy lau", "劉德華", "刘德华"], era: "90年代經典", aliases: ["一起走过的日子"], notes: [293.66, 329.63, 349.23, 440, 392, 349.23, 329.63] },
+      { id: "chong_lau_bat_sik", title: "分分鐘需要你", searchQuery: "分分鐘需要你 林子祥", matchKeywords: ["分分鐘需要你", "分分钟需要你"], artist: "林子祥", artistAliases: ["george lam", "林子祥"], era: "80年代經典", aliases: ["分分钟需要你"], notes: [293.66, 329.63, 349.23, 440, 392, 349.23, 329.63] },
 
       { id: "fu_si_saan_haa", title: "富士山下", searchQuery: "富士山下 陳奕迅", matchKeywords: ["富士山下"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: [], notes: [392, 440, 493.88, 523.25, 493.88, 440, 392, 329.63] },
       { id: "fau_kwa", title: "浮誇", searchQuery: "浮誇 陳奕迅", matchKeywords: ["浮誇", "浮夸"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["浮夸"], notes: [220, 261.63, 329.63, 440, 493.88, 523.25, 659.25] },
@@ -680,40 +680,40 @@
       { id: "naam_yan_ktv", title: "男人KTV", searchQuery: "男人KTV 側田", matchKeywords: ["男人ktv"], artist: "側田", artistAliases: ["justin lo", "側田", "侧田"], era: "00年代K歌", aliases: [], notes: [293.66, 349.23, 440, 392, 349.23, 329.63, 293.66] },
       { id: "gang_gang_yu_waai", title: "耿耿於懷", searchQuery: "耿耿於懷 麥浚龍", matchKeywords: ["耿耿於懷", "耿耿于怀"], artist: "麥浚龍", artistAliases: ["juno mak", "麥浚龍", "麦浚龙"], era: "00年代K歌", aliases: ["耿耿于怀"], notes: [329.63, 392, 493.88, 440, 392, 329.63, 293.66] },
       { id: "hei_tip_gaai", title: "越吻越傷心", searchQuery: "越吻越傷心 蘇永康", matchKeywords: ["越吻越傷心", "越吻越伤心"], artist: "蘇永康", artistAliases: ["william so", "蘇永康", "苏永康"], era: "90年代經典", aliases: ["越吻越伤心"], notes: [392, 329.63, 261.63, 293.66, 329.63, 392, 440] },
-      { id: "chung_waa_yat_yu", title: "鍾無艷", searchQuery: "鍾無艷 謝安琪", matchKeywords: ["鍾無艷", "钟无艳"], artist: "謝安琪", artistAliases: ["kay tse", "謝安琪", "谢安琪"], era: "00年代K歌", aliases: ["钟无艳"], notes: [349.23, 440, 392, 349.23, 329.63, 293.66, 261.63] },
+      { id: "chung_waa_yat_yu", title: "情歌", searchQuery: "情歌 側田", matchKeywords: ["情歌"], artist: "側田", artistAliases: ["justin lo", "側田", "侧田"], era: "00年代K歌", aliases: [], notes: [349.23, 440, 392, 349.23, 329.63, 293.66, 261.63] },
       { id: "so_go", title: "痛愛", searchQuery: "痛愛 容祖兒", matchKeywords: ["痛愛", "痛爱"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: ["痛爱"], notes: [440, 493.88, 523.25, 493.88, 440, 392, 349.23] },
       { id: "lou_si_daai_chi", title: "習慣失戀", searchQuery: "習慣失戀 容祖兒", matchKeywords: ["習慣失戀", "习惯失恋"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: ["习惯失恋"], notes: [392, 440, 392, 329.63, 293.66, 261.63, 293.66] },
       { id: "ching_yung", title: "花花宇宙", searchQuery: "花花宇宙 陳慧琳", matchKeywords: ["花花宇宙"], artist: "陳慧琳", artistAliases: ["kelly chen", "陳慧琳", "陈慧琳"], era: "00年代K歌", aliases: [], notes: [523.25, 523.25, 659.25, 587.33, 523.25, 440, 523.25] },
       { id: "mei_lai_dak_bat_siu", title: "終身美麗", searchQuery: "終身美麗 鄭秀文", matchKeywords: ["終身美麗", "终身美丽"], artist: "鄭秀文", artistAliases: ["sammi cheng", "鄭秀文", "郑秀文"], era: "00年代K歌", aliases: ["终身美丽"], notes: [329.63, 392, 523.25, 493.88, 440, 392, 440] },
-      { id: "gam_yee_lai", title: "奇洛李維斯回信", searchQuery: "奇洛李維斯回信 薛凱琪", matchKeywords: ["奇洛李維斯回信", "奇洛李维斯回信"], artist: "薛凱琪", artistAliases: ["fiona sit", "薛凱琪", "薛凯琪"], era: "00年代K歌", aliases: ["奇洛李维斯回信"], notes: [392, 440, 523.25, 440, 392, 329.63, 392] },
+      { id: "gam_yee_lai", title: "886", searchQuery: "886 薛凱琪", matchKeywords: ["886"], artist: "薛凱琪", artistAliases: ["fiona sit", "薛凱琪", "薛凯琪"], era: "00年代K歌", aliases: [], notes: [392, 440, 523.25, 440, 392, 329.63, 392] },
       { id: "si_yan_po_saan", title: "男孩像你", searchQuery: "男孩像你 薛凱琪", matchKeywords: ["男孩像你"], artist: "薛凱琪", artistAliases: ["fiona sit", "薛凱琪", "薛凯琪"], era: "00年代K歌", aliases: [], notes: [261.63, 329.63, 392, 493.88, 523.25, 493.88, 392] },
 
-      { id: "ching_cheun_jung", title: "青春頌", searchQuery: "青春頌 許廷鏗", matchKeywords: ["青春頌", "青春颂"], artist: "許廷鏗", artistAliases: ["alfred hui", "許廷鏗", "许廷铿"], era: "2010s熱播", aliases: ["青春颂"], notes: [392, 440, 493.88, 523.25, 587.33, 659.25, 587.33] },
+      { id: "ching_cheun_jung", title: "面具", searchQuery: "面具 許廷鏗", matchKeywords: ["面具"], artist: "許廷鏗", artistAliases: ["alfred hui", "許廷鏗", "许廷铿"], era: "2010s熱播", aliases: [], notes: [392, 440, 493.88, 523.25, 587.33, 659.25, 587.33] },
       { id: "mou_jeun", title: "無盡", searchQuery: "無盡 Supper Moment", matchKeywords: ["無盡", "无尽"], artist: "Supper Moment", artistAliases: ["supper moment"], era: "2010s熱播", aliases: ["无尽"], notes: [329.63, 392, 440, 523.25, 587.33, 523.25, 440] },
       { id: "hau_lat_sing_gwong", title: "幸福之歌", searchQuery: "幸福之歌 Supper Moment", matchKeywords: ["幸福之歌"], artist: "Supper Moment", artistAliases: ["supper moment"], era: "2010s熱播", aliases: [], notes: [261.63, 392, 440, 392, 329.63, 293.66, 261.63] },
       { id: "hing_go_yau_nei", title: "櫻花樹下", searchQuery: "櫻花樹下 張敬軒", matchKeywords: ["櫻花樹下", "樱花树下"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "2010s熱播", aliases: ["樱花树下"], notes: [392, 440, 523.25, 493.88, 440, 392, 329.63] },
       { id: "yu_go_sing_gwong", title: "酷愛", searchQuery: "酷愛 張敬軒", matchKeywords: ["酷愛", "酷爱"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "2010s熱播", aliases: ["酷爱"], notes: [440, 523.25, 493.88, 440, 392, 329.63, 440] },
       { id: "hin_hing_chi_sing", title: "天梯", searchQuery: "天梯 C AllStar", matchKeywords: ["天梯"], artist: "C AllStar", artistAliases: ["c allstar"], era: "2010s熱播", aliases: [], notes: [293.66, 329.63, 392, 440, 493.88, 523.25, 587.33] },
-      { id: "sing_gwong_yau_nei", title: "那誰", searchQuery: "那誰 蘇永康", matchKeywords: ["那誰", "那谁"], artist: "蘇永康", artistAliases: ["william so", "蘇永康", "苏永康"], era: "2010s熱播", aliases: ["那谁"], notes: [329.63, 293.66, 261.63, 293.66, 329.63, 392, 329.63] },
+      { id: "sing_gwong_yau_nei", title: "獻世", searchQuery: "獻世 陳小春", matchKeywords: ["獻世", "献世"], artist: "陳小春", artistAliases: ["jordan chan", "陳小春", "陈小春"], era: "00年代K歌", aliases: ["献世"], notes: [329.63, 293.66, 261.63, 293.66, 329.63, 392, 329.63] },
       { id: "ngo_deui_nei", title: "雙失情人節", searchQuery: "雙失情人節 Twins", matchKeywords: ["雙失情人節", "双失情人节"], artist: "Twins", artistAliases: ["twins"], era: "00年代K歌", aliases: ["双失情人节"], notes: [349.23, 392, 440, 523.25, 440, 392, 349.23] },
       { id: "suet_wai", title: "高山低谷", searchQuery: "高山低谷 林奕匡", matchKeywords: ["高山低谷"], artist: "林奕匡", artistAliases: ["phil lam", "林奕匡"], era: "2010s熱播", aliases: [], notes: [261.63, 293.66, 392, 440, 392, 329.63, 293.66] },
 
       { id: "sui_yuet_yu_go", title: "歲月如歌", searchQuery: "歲月如歌 陳奕迅", matchKeywords: ["歲月如歌", "岁月如歌"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["岁月如歌"], notes: [392, 440, 523.25, 523.25, 587.33, 523.25, 440] },
       { id: "yu_go_ngo_yau_nei", title: "餘震", searchQuery: "餘震 張敬軒", matchKeywords: ["餘震", "余震"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "00年代K歌", aliases: ["余震"], notes: [329.63, 392, 440, 392, 329.63, 293.66, 261.63] },
-      { id: "ching_yan_gok", title: "情意結", searchQuery: "情意結 陳慧嫻", matchKeywords: ["情意結", "情意结"], artist: "陳慧嫻", artistAliases: ["priscilla chan", "陳慧嫻", "陈慧娴"], era: "00年代K歌", aliases: ["情意结"], notes: [293.66, 349.23, 440, 493.88, 523.25, 493.88, 440] },
+      { id: "ching_yan_gok", title: "傻女", searchQuery: "傻女 陳慧嫻", matchKeywords: ["傻女"], artist: "陳慧嫻", artistAliases: ["priscilla chan", "陳慧嫻", "陈慧娴"], era: "80年代經典", aliases: [], notes: [293.66, 349.23, 440, 493.88, 523.25, 493.88, 440] },
       { id: "gei_yik_min", title: "記憶棉", searchQuery: "記憶棉 張天賦", matchKeywords: ["記憶棉", "记忆棉"], artist: "MC 張天賦", artistAliases: ["mc cheung", "張天賦", "张天赋"], era: "2020s熱播", aliases: ["记忆棉"], notes: [349.23, 392, 440, 523.25, 493.88, 440, 392] },
       { id: "faan_dui_mou_haau", title: "陀飛輪", searchQuery: "陀飛輪 陳奕迅", matchKeywords: ["陀飛輪", "陀飞轮"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "2010s熱播", aliases: ["陀飞轮"], notes: [261.63, 329.63, 392, 440, 493.88, 523.25, 493.88] },
       { id: "sai_yat", title: "好心好報", searchQuery: "好心好報 方力申 鄧麗欣", matchKeywords: ["好心好報", "好心好报"], artist: "方力申 / 鄧麗欣", artistAliases: ["alex fong", "stephy tang", "方力申", "鄧麗欣"], era: "00年代K歌", aliases: ["好心好报"], notes: [392, 493.88, 587.33, 523.25, 493.88, 440, 392] },
       { id: "yat_yan_ji_ging", title: "一人之境", searchQuery: "一人之境 林家謙", matchKeywords: ["一人之境"], artist: "林家謙", artistAliases: ["terence lam", "林家謙", "林家谦"], era: "2020s熱播", aliases: [], notes: [329.63, 392, 440, 392, 293.66, 329.63, 261.63] },
       { id: "mou_laai", title: "無賴", searchQuery: "無賴 鄭中基", matchKeywords: ["無賴", "无赖"], artist: "鄭中基", artistAliases: ["ronald cheng", "鄭中基", "郑中基"], era: "00年代K歌", aliases: ["无赖"], notes: [392, 440, 523.25, 493.88, 440, 392, 329.63] },
       { id: "chi_yi_yu_min", title: "春秋", searchQuery: "春秋 張敬軒", matchKeywords: ["春秋"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "00年代K歌", aliases: [], notes: [349.23, 440, 493.88, 523.25, 493.88, 440, 349.23] },
-      { id: "siu_fong_fong_2", title: "羅生門", searchQuery: "羅生門 麥浚龍 謝安琪", matchKeywords: ["羅生門", "罗生门"], artist: "麥浚龍 / 謝安琪", artistAliases: ["juno mak", "kay tse", "麥浚龍", "謝安琪"], era: "2010s熱播", aliases: ["罗生门"], notes: [392, 523.25, 587.33, 659.25, 587.33, 523.25, 392] },
+      { id: "siu_fong_fong_2", title: "友共情", searchQuery: "友共情 古巨基", matchKeywords: ["友共情"], artist: "古巨基", artistAliases: ["leo ku", "古巨基"], era: "90年代經典", aliases: [], notes: [392, 523.25, 587.33, 659.25, 587.33, 523.25, 392] },
       { id: "si_gai_mei_yat", title: "人來人往", searchQuery: "人來人往 陳奕迅", matchKeywords: ["人來人往", "人来人往"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["人来人往"], notes: [329.63, 440, 392, 329.63, 293.66, 329.63, 392] },
-      { id: "sam_fa_fong", title: "心花怒放", searchQuery: "心花怒放 容祖兒", matchKeywords: ["心花怒放"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: [], notes: [261.63, 392, 440, 493.88, 523.25, 493.88, 440] },
+      { id: "sam_fa_fong", title: "隆重登場", searchQuery: "隆重登場 容祖兒", matchKeywords: ["隆重登場", "隆重登场"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: ["隆重登场"], notes: [261.63, 392, 440, 493.88, 523.25, 493.88, 440] },
 
       // 新增及替換曲目（維持 80 首跨年代廣東歌）
-      { id: "ngo_ga_wong_sik", title: "我歌故我在", searchQuery: "我歌故我在 謝安琪", matchKeywords: ["我歌故我在"], artist: "謝安琪", artistAliases: ["kay tse", "謝安琪", "谢安琪"], era: "2010s熱播", aliases: [], notes: [392, 440, 523.25, 493.88, 440, 392, 349.23] },
-      { id: "saam_yat_saam_maan_lin", title: "任我行", searchQuery: "任我行 陳奕迅", matchKeywords: ["任我行"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "2010s熱播", aliases: [], notes: [329.63, 392, 440, 493.88, 523.25, 493.88, 440] },
+      { id: "ngo_ga_wong_sik", title: "就算世界無童話", searchQuery: "就算世界無童話 衛蘭", matchKeywords: ["就算世界無童話", "就算世界无童话"], artist: "衛蘭", artistAliases: ["janice vidal", "衛蘭", "卫兰"], era: "00年代K歌", aliases: ["就算世界无童话"], notes: [392, 440, 523.25, 493.88, 440, 392, 349.23] },
+      { id: "saam_yat_saam_maan_lin", title: "葡萄成熟時", searchQuery: "葡萄成熟時 陳奕迅", matchKeywords: ["葡萄成熟時", "葡萄成熟时"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["葡萄成熟时"], notes: [329.63, 392, 440, 493.88, 523.25, 493.88, 440] },
       { id: "daan_che", title: "單車", searchQuery: "單車 陳奕迅", matchKeywords: ["單車", "单车"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["单车"], notes: [261.63, 329.63, 392, 440, 392, 329.63, 293.66] },
       { id: "siu_sing_si_dai", title: "高妹", searchQuery: "高妹 李克勤", matchKeywords: ["高妹"], artist: "李克勤", artistAliases: ["hacken lee", "李克勤"], era: "00年代K歌", aliases: [], notes: [392, 440, 493.88, 523.25, 493.88, 440, 392] },
       { id: "ye_mei", title: "野孩子", searchQuery: "野孩子 楊千嬅", matchKeywords: ["野孩子"], artist: "楊千嬅", artistAliases: ["miriam yeung", "楊千嬅", "杨千嬅"], era: "00年代K歌", aliases: [], notes: [349.23, 392, 440, 392, 349.23, 329.63, 293.66] },
@@ -721,7 +721,7 @@
       { id: "ngo_oi_lei_ga", title: "愛得太遲", searchQuery: "愛得太遲 古巨基", matchKeywords: ["愛得太遲", "爱得太迟"], artist: "古巨基", artistAliases: ["leo ku", "古巨基"], era: "00年代K歌", aliases: ["爱得太迟"], notes: [392, 523.25, 493.88, 440, 392, 329.63, 392] },
       { id: "sam_daam", title: "心淡", searchQuery: "心淡 容祖兒", matchKeywords: ["心淡"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: [], notes: [329.63, 293.66, 261.63, 293.66, 329.63, 392, 440] },
       { id: "saan_hoi_gwaan", title: "十六號愛人", searchQuery: "十六號愛人 容祖兒", matchKeywords: ["十六號愛人", "十六号爱人"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "00年代K歌", aliases: ["十六号爱人", "16號愛人", "16号爱人"], notes: [392, 440, 523.25, 587.33, 523.25, 493.88, 440] },
-      { id: "fa_ga", title: "追風箏的風箏", searchQuery: "追風箏的風箏 容祖兒 林欣彤", matchKeywords: ["追風箏的風箏", "追风筝的风筝"], artist: "容祖兒 / 林欣彤", artistAliases: ["joey yung", "mag lam", "容祖兒", "林欣彤"], era: "2010s熱播", aliases: ["追风筝的风筝"], notes: [261.63, 329.63, 392, 440, 392, 329.63, 261.63] },
+      { id: "fa_ga", title: "逃避你", searchQuery: "逃避你 容祖兒", matchKeywords: ["逃避你"], artist: "容祖兒", artistAliases: ["joey yung", "容祖兒", "容祖儿"], era: "90年代經典", aliases: [], notes: [261.63, 329.63, 392, 440, 392, 329.63, 261.63] },
       { id: "sui_yuet_mou_sing", title: "離家出走", searchQuery: "離家出走 衛蘭", matchKeywords: ["離家出走", "离家出走"], artist: "衛蘭", artistAliases: ["janice vidal", "衛蘭", "卫兰"], era: "00年代K歌", aliases: ["离家出走"], notes: [349.23, 440, 493.88, 523.25, 493.88, 440, 392] },
       { id: "daai_go", title: "大哥", searchQuery: "大哥 衛蘭", matchKeywords: ["大哥"], artist: "衛蘭", artistAliases: ["janice vidal", "衛蘭", "卫兰"], era: "00年代K歌", aliases: [], notes: [329.63, 392, 440, 392, 349.23, 329.63, 293.66] },
       { id: "mou_yan_ji_ging", title: "目黑", searchQuery: "目黑 周國賢", matchKeywords: ["目黑"], artist: "周國賢", artistAliases: ["endy chow", "周國賢", "周国贤"], era: "00年代K歌", aliases: [], notes: [293.66, 392, 440, 493.88, 440, 392, 329.63] },
@@ -1210,7 +1210,9 @@
       "界": "界", "童": "童", "话": "話", "唤": "喚", "深": "深", "讲": "講",
       "未": "未", "来": "來", "侠": "俠", "双": "雙", "失": "失", "节": "節",
       "候": "候", "往": "往", "离": "離", "出": "出", "走": "走", "许": "許",
-      "注": "注", "骄": "驕", "傲": "傲"
+      "注": "注", "骄": "驕", "傲": "傲", "里": "裡", "着": "著", "迷": "迷",
+      "献": "獻", "隆": "隆", "重": "重", "登": "登", "熟": "熟", "逃": "逃",
+      "避": "避"
     };
 
     function normalizeSongTitle(str) {
