@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>霓虹金曲夜｜聽歌仔估歌名（多通道區網＋跨網連線版）</title>
+  <title>霓虹金曲夜｜聽歌仔估歌名 </title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -169,7 +169,7 @@
       卡拉ＯＫ金曲夜
     </div>
     <div class="hk-vertical-sign px-2.5 py-4 rounded-xl text-pink-300 font-black tracking-widest text-base" style="border-color:#ff2a85; box-shadow:0 0 15px rgba(255,42,133,0.5);">
-      原曲播兩次搶答戰
+      聽歌猜名搶答戰
     </div>
   </div>
 
@@ -240,14 +240,14 @@
         <div class="absolute -bottom-24 -left-24 w-56 h-56 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/50 text-emerald-300 text-xs sm:text-sm font-bold mb-3">
-          <span>🎧</span> 每局 10 首：前10秒原曲播 2 次 ＋ 最後10秒衝刺作答（80 首廣東歌）
+          <span>🎧</span> 每局 10 首：先播 10 秒原曲片段 ＋ 25 秒充裕思考作答（80 首廣東歌）
         </div>
 
         <h2 class="text-3xl sm:text-5xl font-black mb-3 tracking-tight leading-tight">
-          <span class="neon-text-cyan">原曲播兩次</span> <span class="text-white">再衝刺</span> <span class="neon-text-pink">鬥快搶咪！</span>
+          <span class="neon-text-cyan">聽十秒原曲</span> <span class="text-white">靜心思考</span> <span class="neon-text-pink">鬥快搶咪！</span>
         </h2>
         <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-6 leading-relaxed">
-          每局固定 10 首歌，每題限時 30 秒：首 10 秒播放原曲片段第 1 次、10–20 秒自動重播第 2 次，最後 10 秒（20–30 秒）全力衝刺輸入歌名（唔識答可輸入 <code class="text-amber-300 font-bold">skip</code> 跳過）！
+          每局固定 10 首歌，每題限時 35 秒：首 10 秒播放原曲片段（只播一次，不打斷思考），隨後 25 秒靜心回想並輸入歌名（唔識答可輸入 <code class="text-amber-300 font-bold">skip</code> 跳過）！
         </p>
 
         <!-- 玩家花名設定 -->
@@ -303,7 +303,7 @@
               </div>
               <h3 class="text-xl font-black text-white group-hover:text-pink-300 transition">單人金曲挑戰賽</h3>
               <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                每局隨機抽取 10 首廣東歌，每題 30 秒聽足兩次原曲片段再衝刺！支援「字數空格提示（_ _ _）」、「歌手/年代提示」及隨時 <code class="text-amber-300">skip</code> 跳過。
+                每局隨機抽取 10 首廣東歌，聽完 10 秒原曲後有足足 25 秒思考作答！支援「字數空格提示（_ _ _）」、「歌手/年代提示」及隨時 <code class="text-amber-300">skip</code> 跳過。
               </p>
             </div>
 
@@ -321,7 +321,7 @@
               </div>
               <h3 class="text-xl font-black text-white group-hover:text-cyan-300 transition">Online 好友搶答戰</h3>
               <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                建立 4 位數房號邀請朋友，每局固定 10 首歌，全員同步收聽同一首原曲（播 2 次＋10 秒衝刺），鬥快搶分兼發送表情互動！
+                建立 4 位數房號邀請朋友，每局固定 10 首歌，全員同步收聽 10 秒原曲＋25 秒思考搶答，鬥快搶分兼發送表情互動！
               </p>
             </div>
 
@@ -344,8 +344,8 @@
       <!-- 底部特色簡介 -->
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center text-xs sm:text-sm">
         <div class="neon-card rounded-2xl p-3.5">
-          <div class="text-emerald-400 font-black mb-1">⏱️ 30秒三段式節奏</div>
-          <p class="text-slate-400">0–10s 原曲 #1、10–20s 原曲 #2、20–30s 最後 10 秒作答衝刺。</p>
+          <div class="text-emerald-400 font-black mb-1">⏱️ 10s 播歌 + 25s 思考</div>
+          <p class="text-slate-400">0–10s 專心聽原曲一次，10–35s 靜心回想歌名不再被音樂打斷。</p>
         </div>
         <div class="neon-card rounded-2xl p-3.5">
           <div class="text-amber-300 font-black mb-1">🎶 80 首跨年代廣東歌</div>
@@ -388,7 +388,7 @@
         <div id="hostSettingsPanel" class="hidden rounded-2xl bg-slate-950/80 border border-pink-500/35 p-4 space-y-4">
           <div class="flex items-center justify-between text-xs font-bold text-pink-300 uppercase tracking-wider">
             <span class="flex items-center gap-1.5"><span>👑</span> 房主對戰規則設定</span>
-            <span class="px-2.5 py-0.5 rounded-lg bg-pink-500/20 border border-pink-400/40 text-pink-200">固定 10 題｜每題 30 秒</span>
+            <span class="px-2.5 py-0.5 rounded-lg bg-pink-500/20 border border-pink-400/40 text-pink-200">固定 10 題｜10s播歌+25s作答</span>
           </div>
           <div class="space-y-3">
             <div>
@@ -400,13 +400,13 @@
             </div>
           </div>
           <p id="ruleModeHint" class="text-xs text-slate-400">
-            💡 鬥快搶答制：首位答中獲最高分（+150 額外獎勵），其餘玩家仍可在 30 秒內答中爭奪名次分數！
+            💡 鬥快搶答制：首位答中獲最高分（+150 額外獎勵），其餘玩家仍可在 35 秒內答中爭奪名次分數！
           </p>
         </div>
 
         <!-- 訪客顯示目前規則 -->
         <div id="guestSettingsInfo" class="hidden rounded-2xl bg-slate-950/65 border border-slate-700/70 p-4 text-center text-sm text-slate-300">
-          目前規則：<span class="font-bold text-pink-300">固定 10 題</span>（每題 30 秒）｜ <span id="guestModeInfo" class="font-bold text-cyan-300">鬥快搶答制</span>
+          目前規則：<span class="font-bold text-pink-300">固定 10 題</span>（10s播歌 + 25s思考）｜ <span id="guestModeInfo" class="font-bold text-cyan-300">鬥快搶答制</span>
         </div>
 
         <!-- 大廳底部操作按鈕 -->
@@ -433,15 +433,15 @@
             🔥 0 連勝
           </div>
           <div id="hudRoomTag" class="hidden sm:inline-block px-2.5 py-1 rounded-lg bg-slate-800 text-xs text-cyan-300 font-bold">
-            單人挑戰
+            🎤 單人挑戰
           </div>
         </div>
 
-        <!-- 30秒倒數計時器 -->
+        <!-- 35秒倒數計時器 -->
         <div class="flex items-center gap-2">
-          <span class="text-xs text-slate-400 hidden sm:inline">30s 倒數</span>
+          <span class="text-xs text-slate-400 hidden sm:inline">剩餘秒數</span>
           <div id="hudTimerBox" class="px-4 py-1 rounded-xl bg-slate-950 border border-cyan-400/60 font-digital text-2xl sm:text-3xl font-black text-cyan-300 min-w-[78px] text-center">
-            30
+            35
           </div>
         </div>
 
@@ -477,27 +477,24 @@
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span id="audioStatusLabel" class="text-xs sm:text-sm font-bold text-emerald-300 flex items-center gap-2">
                 <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-                第 1 次原曲播放中 (0–10s)...
+                原曲片段播放中 (0–10s)...
               </span>
               <span id="introWindowBadge" class="px-2.5 py-0.5 rounded-lg bg-slate-900 border border-slate-700 text-[11px] text-slate-300 font-digital">
-                00.0s / 30.0s
+                00.0s / 35.0s
               </span>
             </div>
 
-            <!-- 30秒三階段指示器 (0-10s / 10-20s / 20-30s) -->
-            <div class="grid grid-cols-3 gap-1.5 text-center text-[11px] font-bold">
-              <div id="phaseBadge1" class="py-1.5 px-2 rounded-xl bg-cyan-500/25 border border-cyan-400 text-cyan-200 transition">
-                🎵 第1次原曲 (0–10s)
+            <!-- 35秒兩階段指示器 (0-10s 播放原曲 / 10-35s 靜心思考作答) -->
+            <div class="grid grid-cols-2 gap-2 text-center text-xs font-bold">
+              <div id="phaseBadge1" class="py-1.5 px-2.5 rounded-xl bg-cyan-500/25 border border-cyan-400 text-cyan-200 transition">
+                🎵 原曲片段播放 (0–10s)
               </div>
-              <div id="phaseBadge2" class="py-1.5 px-2 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-400 transition">
-                🔁 第2次原曲 (10–20s)
-              </div>
-              <div id="phaseBadge3" class="py-1.5 px-2 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-400 transition">
-                ⚡ 最後10秒衝刺 (20–30s)
+              <div id="phaseBadge2" class="py-1.5 px-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-400 transition">
+                🧠 靜心思考作答時間 (10–35s)
               </div>
             </div>
 
-            <!-- 30秒總進度條 -->
+            <!-- 35秒總進度條 -->
             <div class="w-full h-2.5 rounded-full bg-slate-900 overflow-hidden border border-slate-800 relative">
               <div id="introProgressBar" class="h-full bg-gradient-to-r from-cyan-400 via-pink-500 to-amber-400 w-0 transition-all duration-100"></div>
             </div>
@@ -511,7 +508,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 min-h-[34px]">
               <div id="activeClues" class="flex flex-wrap gap-2 text-xs">
                 <span class="px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-400">
-                  💡 唔識歌名？可按右邊提示按鈕，或輸入 skip 跳過！
+                  💡 播完 10 秒後有 25 秒思考時間，唔識答可輸入 skip 跳過！
                 </span>
               </div>
 
@@ -637,7 +634,7 @@
   </main>
 
   <footer class="w-full max-w-4xl text-center text-[11px] sm:text-xs text-slate-500 py-2 z-10">
-    霓虹金曲夜 Cantopop Music Party ｜ 30秒原曲雙重播放 · Firebase Realtime Database 跨網同步引擎
+    霓虹金曲夜 Cantopop Music Party ｜ 10s原曲 + 25s思考作答 · Firebase Realtime Database 跨網同步引擎
   </footer>
 
   <!-- ==================== 應用程式邏輯與 Firebase Realtime Database 同步引擎 ==================== -->
@@ -647,7 +644,7 @@
     import { getDatabase, ref, get, set, update, onValue, onDisconnect } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
 
     const FIXED_TOTAL_ROUNDS = 10;
-    const QUESTION_DURATION_SEC = 30;
+    const QUESTION_DURATION_SEC = 35;
     const INTRO_LOOP_SEC = 10;
 
     // =========================================================================
@@ -659,8 +656,8 @@
       { id: "gwang_fai_seui_yuet", title: "光輝歲月", searchQuery: "光輝歲月 Beyond", matchKeywords: ["光輝歲月", "光辉岁月"], artist: "Beyond", artistAliases: ["beyond"], era: "90年代經典", aliases: ["光辉岁月"], notes: [329.63, 329.63, 392, 440, 392, 329.63, 293.66, 329.63] },
       { id: "jui", title: "追", searchQuery: "追 張國榮", matchKeywords: ["追"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "90年代經典", aliases: [], notes: [261.63, 329.63, 392, 440, 392, 329.63, 293.66, 261.63] },
       { id: "gam_sang_gam_sai", title: "今生今世", searchQuery: "今生今世 張國榮", matchKeywords: ["今生今世"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "90年代經典", aliases: [], notes: [349.23, 440, 523.25, 493.88, 440, 392, 349.23] },
-      { id: "monica", title: "Monica", searchQuery: "Monica 張國榮", matchKeywords: ["monica"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "80年代經典", aliases: ["莫妮卡"], notes: [440, 440, 523.25, 440, 392, 329.63, 392, 440] },
-      { id: "jik_yeung_ji_go", title: "夕陽之歌", searchQuery: "夕陽之歌 梅艷芳", matchKeywords: ["夕陽之歌", "夕阳之歌"], artist: "梅艷芳", artistAliases: ["anita mui", "梅艷芳", "梅艳芳"], era: "80年代經典", aliases: ["夕阳之歌"], notes: [392, 349.23, 329.63, 293.66, 261.63, 293.66, 329.63] },
+      { id: "sai_gaai_chat_yat", title: "七友", searchQuery: "七友 梁漢文", matchKeywords: ["七友"], artist: "梁漢文", artistAliases: ["edmond leung", "梁漢文", "梁汉文"], era: "00年代K歌", aliases: [], notes: [392, 440, 523.25, 493.88, 440, 392, 329.63] },
+      { id: "luk_yau_si_si", title: "六月飛霜", searchQuery: "十面埋伏 陳奕迅", matchKeywords: ["十面埋伏"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: ["十面埋伏"], notes: [329.63, 392, 440, 523.25, 493.88, 440, 392] },
       { id: "mui_tin_oi_nei_do_yat_se", title: "每天愛你多一些", searchQuery: "每天愛你多一些 張學友", matchKeywords: ["每天愛你多一些", "每天爱你多一些"], artist: "張學友", artistAliases: ["jacky cheung", "張學友", "张学友"], era: "90年代經典", aliases: ["每天爱你多一些"], notes: [392, 440, 493.88, 523.25, 587.33, 523.25, 493.88, 440] },
       { id: "lei_heung_laan", title: "李香蘭", searchQuery: "李香蘭 張學友", matchKeywords: ["李香蘭", "李香兰"], artist: "張學友", artistAliases: ["jacky cheung", "張學友", "张学友"], era: "90年代經典", aliases: ["李香兰"], notes: [329.63, 293.66, 261.63, 246.94, 220, 246.94, 261.63, 293.66] },
       { id: "yau_ching_seui_yuet", title: "友情歲月", searchQuery: "友情歲月 鄭伊健", matchKeywords: ["友情歲月", "友情岁月"], artist: "鄭伊健", artistAliases: ["ekin cheng", "鄭伊健", "郑伊健"], era: "90年代經典", aliases: ["友情岁月"], notes: [293.66, 329.63, 392, 440, 392, 329.63, 293.66, 246.94] },
@@ -708,7 +705,7 @@
       { id: "lou_paai_yeuk_wui", title: "老派約會之必要", searchQuery: "老派約會之必要 張天賦", matchKeywords: ["老派約會之必要", "老派约会之必要"], artist: "MC 張天賦", artistAliases: ["mc cheung", "張天賦", "张天赋"], era: "2020s熱播", aliases: ["老派约会之必要", "老派約會"], notes: [261.63, 329.63, 392, 440, 493.88, 523.25, 493.88] },
       { id: "sai_yat", title: "世一", searchQuery: "世一 張天賦", matchKeywords: ["世一"], artist: "MC 張天賦", artistAliases: ["mc cheung", "張天賦", "张天赋"], era: "2020s熱播", aliases: [], notes: [392, 493.88, 587.33, 523.25, 493.88, 440, 392] },
       { id: "yat_yan_ji_ging", title: "一人之境", searchQuery: "一人之境 林家謙", matchKeywords: ["一人之境"], artist: "林家謙", artistAliases: ["terence lam", "林家謙", "林家谦"], era: "2020s熱播", aliases: [], notes: [329.63, 392, 440, 392, 293.66, 329.63, 261.63] },
-      { id: "mau_jung_lou_pang_yau", title: "某種老朋友", searchQuery: "某種老朋友 林家謙", matchKeywords: ["某種老朋友", "某种老朋友"], artist: "林家謙", artistAliases: ["terence lam", "林家謙", "林家谦"], era: "2020s熱播", aliases: ["某种老朋友"], notes: [293.66, 329.63, 392, 329.63, 261.63, 293.66, 246.94] },
+      { id: "mou_laai", title: "無賴", searchQuery: "無賴 鄭中基", matchKeywords: ["無賴", "无赖"], artist: "鄭中基", artistAliases: ["ronald cheng", "鄭中基", "郑中基"], era: "00年代K歌", aliases: ["无赖"], notes: [392, 440, 523.25, 493.88, 440, 392, 329.63] },
       { id: "chiu_long_gwan", title: "俏郎君", searchQuery: "俏郎君 張敬軒", matchKeywords: ["俏郎君"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "2020s熱播", aliases: [], notes: [349.23, 440, 493.88, 523.25, 493.88, 440, 349.23] },
       { id: "ding_go_tin_si", title: "隱形遊樂場", searchQuery: "隱形遊樂場 張敬軒", matchKeywords: ["隱形遊樂場", "隐形游乐场"], artist: "張敬軒", artistAliases: ["hins cheung", "張敬軒", "张敬轩"], era: "2020s熱播", aliases: ["隐形游乐场"], notes: [392, 523.25, 587.33, 659.25, 587.33, 523.25, 392] },
       { id: "chuen_lo_sing", title: "樹窿", searchQuery: "樹窿 Serrini", matchKeywords: ["樹窿", "树窿"], artist: "Serrini", artistAliases: ["serrini"], era: "2020s熱播", aliases: ["树窿"], notes: [329.63, 440, 392, 329.63, 293.66, 329.63, 392] },
@@ -733,12 +730,12 @@
       { id: "nga_ji_sing", title: "雅俗共賞", searchQuery: "銀河修理員 Dear Jane", matchKeywords: ["銀河修理員", "银河修理员"], artist: "Dear Jane", artistAliases: ["dear jane"], era: "2020s熱播", aliases: ["銀河修理員", "银河修理员"], notes: [329.63, 392, 440, 523.25, 587.33, 523.25, 440] },
       { id: "na_lei_ji_ga", title: "哪裡只得我共你", searchQuery: "哪裡只得我共你 Dear Jane", matchKeywords: ["哪裡只得我共你", "哪里只得我共你"], artist: "Dear Jane", artistAliases: ["dear jane"], era: "2010s熱播", aliases: ["哪里只得我共你"], notes: [293.66, 349.23, 440, 493.88, 440, 392, 349.23] },
       { id: "nga_wai_seung_gwong", title: "阿牛", searchQuery: "阿牛 陳奕迅", matchKeywords: ["阿牛"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "00年代K歌", aliases: [], notes: [261.63, 329.63, 392, 329.63, 293.66, 261.63, 293.66] },
-      { id: "fung_gwai_ching", title: "風繼續吹", searchQuery: "風繼續吹 張國榮", matchKeywords: ["風繼續吹", "风继续吹"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "80年代經典", aliases: ["风继续吹"], notes: [329.63, 293.66, 261.63, 246.94, 220, 261.63, 293.66] },
-      { id: "oi_dik_gan_yuen", title: "愛的根源", searchQuery: "愛的根源 譚詠麟", matchKeywords: ["愛的根源", "爱的根源"], artist: "譚詠麟", artistAliases: ["alan tam", "譚詠麟", "谭咏麟"], era: "80年代經典", aliases: ["爱的根源"], notes: [392, 440, 493.88, 523.25, 587.33, 523.25, 493.88] },
+      { id: "monica", title: "Monica", searchQuery: "Monica 張國榮", matchKeywords: ["monica"], artist: "張國榮", artistAliases: ["leslie cheung", "張國榮", "张国荣"], era: "80年代經典", aliases: ["莫妮卡"], notes: [440, 440, 523.25, 587.33, 523.25, 440, 392] },
+      { id: "siu_fong_fong", title: "死性不改", searchQuery: "死性不改 Boy'z Twins", matchKeywords: ["死性不改"], artist: "Boy'z / Twins", artistAliases: ["boyz", "twins"], era: "00年代K歌", aliases: [], notes: [349.23, 392, 440, 523.25, 493.88, 440, 392] },
       { id: "saam_tin_leung_ye", title: "狂野之城", searchQuery: "狂野之城 郭富城", matchKeywords: ["狂野之城"], artist: "郭富城", artistAliases: ["aaron kwok", "郭富城"], era: "90年代經典", aliases: [], notes: [440, 440, 523.25, 587.33, 523.25, 440, 392] },
       { id: "na_yat_tin_ngo_mun", title: "那有一天不想你", searchQuery: "那有一天不想你 黎明", matchKeywords: ["那有一天不想你"], artist: "黎明", artistAliases: ["leon lai", "黎明"], era: "90年代經典", aliases: [], notes: [349.23, 392, 440, 493.88, 440, 392, 349.23] },
       { id: "fong_ho_si", title: "發現號", searchQuery: "發現號 RubberBand", matchKeywords: ["發現號", "发现号"], artist: "RubberBand", artistAliases: ["rubberband"], era: "00年代K歌", aliases: ["发现号"], notes: [392, 493.88, 587.33, 659.25, 587.33, 493.88, 392] },
-      { id: "ming_tin_wui_geng_hou", title: "時光倒流一句話", searchQuery: "時光倒流一句話 林家謙", matchKeywords: ["時光倒流一句話", "时光倒流一句话"], artist: "林家謙", artistAliases: ["terence lam", "林家謙", "林家谦"], era: "2020s熱播", aliases: ["时光倒流一句话"], notes: [293.66, 329.63, 392, 440, 392, 329.63, 293.66] }
+      { id: "si_doi_kuk", title: "時代曲", searchQuery: "時代曲 陳奕迅", matchKeywords: ["時代曲", "时代曲"], artist: "陳奕迅", artistAliases: ["eason chan", "陳奕迅", "陈奕迅"], era: "90年代經典", aliases: ["时代曲"], notes: [293.66, 329.63, 392, 440, 392, 329.63, 293.66] }
     ];
 
     const SONG_BY_ID = new Map(CANTOPOP_SONGS.map(s => [s.id, s]));
@@ -755,8 +752,8 @@
         let settled = false;
 
         const cleanup = () => {
-          if (script.parentNode) script.parentNode.removeChild(script);
           try { delete window[cbName]; } catch (_) { window[cbName] = undefined; }
+          if (script.parentNode) script.parentNode.removeChild(script);
         };
 
         const timer = setTimeout(() => {
@@ -920,14 +917,13 @@
 
         this.audio.addEventListener("timeupdate", () => {
           if (this.isIntroMode && this.isPlaying && this.audio.currentTime >= this.introLoopSec) {
-            this.audio.currentTime = 0;
+            this.pauseForFinalRush();
           }
         });
 
         this.audio.addEventListener("ended", () => {
-          if (this.isIntroMode && this.isPlaying) {
-            this.audio.currentTime = 0;
-            this.audio.play().catch(() => {});
+          if (this.isIntroMode) {
+            this.pauseForFinalRush();
           } else {
             this.isPlaying = false;
           }
@@ -1041,11 +1037,21 @@
             await this.audio.play();
             this.isPlaying = true;
             document.getElementById("vinylDisc")?.classList.remove("vinyl-paused");
+            setTimeout(() => {
+              if (this.isIntroMode && this.isPlaying && this.audio.currentTime >= loopSeconds - 0.1) {
+                this.pauseForFinalRush();
+              }
+            }, loopSeconds * 1000);
             return;
           } catch (_) {}
         }
         if (this.currentSong) {
           this._startSynthMelody(this.currentSong);
+          setTimeout(() => {
+            if (this.isIntroMode && this.isPlaying) {
+              this.pauseForFinalRush();
+            }
+          }, loopSeconds * 1000);
         }
       }
 
@@ -1151,7 +1157,8 @@
       "银": "銀", "河": "河", "修": "修", "理": "理", "员": "員", "哪": "哪",
       "里": "裡", "共": "共", "继": "繼", "续": "續", "吹": "吹", "谭": "譚",
       "咏": "詠", "麟": "麟", "根": "根", "源": "源", "发": "發", "现": "現",
-      "号": "號", "时": "時", "光": "光", "倒": "倒", "流": "流", "话": "話"
+      "号": "號", "时": "時", "光": "光", "倒": "倒", "流": "流", "话": "話",
+      "赖": "賴", "代": "代", "曲": "曲"
     };
 
     function normalizeSongTitle(str) {
@@ -1821,25 +1828,19 @@
         if (bar) bar.style.width = `${pct}%`;
 
         const badge = document.getElementById("introWindowBadge");
-        if (badge) badge.textContent = `${clampedElapsed.toFixed(1)}s / 30.0s`;
+        if (badge) badge.textContent = `${clampedElapsed.toFixed(1)}s / ${QUESTION_DURATION_SEC}.0s`;
 
-        let phase = 1;
-        if (clampedElapsed >= 20) phase = 3;
-        else if (clampedElapsed >= 10) phase = 2;
+        const phase = clampedElapsed >= INTRO_LOOP_SEC ? 2 : 1;
 
         const p1 = document.getElementById("phaseBadge1");
         const p2 = document.getElementById("phaseBadge2");
-        const p3 = document.getElementById("phaseBadge3");
-        if (p1 && p2 && p3) {
+        if (p1 && p2) {
           p1.className = phase === 1
-            ? "py-1.5 px-2 rounded-xl bg-cyan-500/25 border border-cyan-400 text-cyan-200 transition"
-            : "py-1.5 px-2 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-500 transition";
+            ? "py-1.5 px-2.5 rounded-xl bg-cyan-500/25 border border-cyan-400 text-cyan-200 transition"
+            : "py-1.5 px-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-500 transition";
           p2.className = phase === 2
-            ? "py-1.5 px-2 rounded-xl bg-pink-500/25 border border-pink-400 text-pink-200 transition"
-            : "py-1.5 px-2 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-500 transition";
-          p3.className = phase === 3
-            ? "py-1.5 px-2 rounded-xl bg-amber-500/25 border border-amber-400 text-amber-200 transition"
-            : "py-1.5 px-2 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-500 transition";
+            ? "py-1.5 px-2.5 rounded-xl bg-amber-500/25 border border-amber-400 text-amber-200 transition"
+            : "py-1.5 px-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-500 transition";
         }
 
         return phase;
@@ -1918,7 +1919,7 @@
         this._updateStreakBadge();
 
         document.getElementById("roundRevealPanel").classList.add("hidden");
-        document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span> 第 1 次原曲片段播放中 (0–10s)...`;
+        document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span> 原曲片段播放中 (0–10s)...`;
 
         ["btnHintSlots", "btnHintMeta", "btnHintArtist"].forEach(id => {
           const b = document.getElementById(id);
@@ -1930,7 +1931,7 @@
 
         document.getElementById("activeClues").innerHTML = `
           <span class="px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-400">
-            💡 原曲片段會自動播 2 次，最後 10 秒全力衝刺！唔識答可輸入 skip 跳過
+            💡 原曲播完一次後有 25 秒靜心作答時間，唔識答可輸入 skip 跳過
           </span>
         `;
 
@@ -1955,15 +1956,8 @@
 
           if (phase === 2 && this.soloState.lastPhase < 2) {
             this.soloState.lastPhase = 2;
-            this.player.playLoopCueSfx();
-            this.player.triggerIntroLoop(INTRO_LOOP_SEC);
-            document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-pink-400 animate-ping"></span> 第 2 次原曲片段重播中 (10–20s)...`;
-          }
-
-          if (phase === 3 && this.soloState.lastPhase < 3) {
-            this.soloState.lastPhase = 3;
             this.player.pauseForFinalRush();
-            document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span> ⚡ 最後 10 秒作答衝刺 (20–30s)！`;
+            document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span> 🧠 靜心思考作答時間 (剩餘 25 秒，可隨時按左方重播)...`;
           }
 
           const remInt = Math.ceil(QUESTION_DURATION_SEC - elapsed);
@@ -2077,7 +2071,7 @@
           badge.textContent = "⏭️ 已跳過本題，揭曉答案！";
         } else {
           badge.className = "inline-block px-4 py-1 rounded-full text-xs sm:text-sm font-black tracking-wider bg-pink-500/25 text-pink-300 border border-pink-400/60";
-          badge.textContent = "⏰ 30秒時間到！差少少就估中啦";
+          badge.textContent = "⏰ 35秒時間到！差少少就估中啦";
         }
 
         document.getElementById("revealArtwork").src = song.artworkUrl || "https://placehold.co/80x80/1e1b4b/00f0ff?text=CD";
@@ -2535,10 +2529,10 @@
             this.onlineState.lastPhase = 1;
             this.onlineState.lastTickSec = 99;
             document.getElementById("roundRevealPanel").classList.add("hidden");
-            document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span> 第 1 次原曲片段播放中 (0–10s)...`;
+            document.getElementById("audioStatusLabel").innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span> 原曲片段播放中 (0–10s)...`;
             document.getElementById("activeClues").innerHTML = `
               <span class="px-2.5 py-1 rounded-lg bg-cyan-950/85 border border-cyan-500/45 text-cyan-200">
-                ⏱️ 原曲播 2 次＋10秒衝刺 ｜ 唔識答可輸入 skip 跳過
+                ⏱️ 10秒原曲播一次 ＋ 25秒思考作答 ｜ 唔識答可輸入 skip 跳過
               </span>
             `;
 
@@ -2644,20 +2638,10 @@
 
           if (phase === 2 && this.onlineState.lastPhase < 2) {
             this.onlineState.lastPhase = 2;
-            this.player.playLoopCueSfx();
-            this.player.triggerIntroLoop(INTRO_LOOP_SEC);
-            const label = document.getElementById("audioStatusLabel");
-            if (label) {
-              label.innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-pink-400 animate-ping"></span> 第 2 次原曲片段重播中 (10–20s)...`;
-            }
-          }
-
-          if (phase === 3 && this.onlineState.lastPhase < 3) {
-            this.onlineState.lastPhase = 3;
             this.player.pauseForFinalRush();
             const label = document.getElementById("audioStatusLabel");
             if (label) {
-              label.innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span> ⚡ 最後 10 秒作答衝刺 (20–30s)！`;
+              label.innerHTML = `<span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span> 🧠 靜心思考作答時間 (剩餘 25 秒)...`;
             }
           }
 
@@ -2836,7 +2820,7 @@
       }
 
       _calcSpeedScore(elapsedSec) {
-        return Math.max(300, Math.round(1000 - elapsedSec * 23));
+        return Math.max(300, Math.round(1000 - elapsedSec * 20));
       }
 
       async skipCurrentRound() {
